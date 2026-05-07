@@ -1,7 +1,7 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #f4f6f8;
+  background: #c8cbce;
 }
 
 .container {
@@ -11,22 +11,26 @@ body {
 /* Navbar */
 .navbar {
   display: flex;
-  gap: 15px;
+  gap: 300px;
   padding: 15px;
-  background: #111827;
+  background: #131b2d;
   color: white;
+
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
 }
 
 .navbar a {
   color: white;
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: auto;
 }
 
 /* Buttons */
 button {
   padding: 8px 12px;
   border: none;
-  background: #2563eb;
+  background: #1b439b;
   color: white;
   border-radius: 6px;
   cursor: pointer;
